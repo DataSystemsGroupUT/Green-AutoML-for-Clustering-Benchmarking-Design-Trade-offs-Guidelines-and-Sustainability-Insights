@@ -1,0 +1,32 @@
+experiment_info:
+  - experiment_name: hpc_detailed_consumption_synthdata_exp
+
+frameworks:
+  - framework: automl4clust 
+  - framework: ml2dac
+
+directories:
+  - directory_results: ./experiments/results
+  - project_directory: <add_project_directory_path>
+  - dataset_directory: ./datasets
+
+experiment_setup:
+  - number_of_cores: 1
+  - slurm_account: <add_slurm_account>
+  - hpc_or_pc: hpc
+  - partition: <add_partition_name>
+  - experiment_hours: 24
+  - sleep_time: 600
+  - soft_time_budgets: 
+    - 60
+    - 600
+  - experiment_type: 1c_exp
+  - pm_sampling: false
+  - pm_api_service_key: _
+  - pm_device_id: _
+  - hard_time_budget: 3680
+  - seeds:
+    - 1,13,45,67,98
+  - all_datasets: false
+  - dataset_names:
+    - dim18-clusters4-instances500-overlap1e-06-1e-05-aspectref5-aspectmaxmin5-radius5-imbalance1-rep11.csv,dim53-clusters11-instances1500-overlap1e-06-1e-05-aspectref3-aspectmaxmin1-radius5-imbalance1-rep2.csv,dim99-clusters18-instances1750-overlap1e-06-1e-05-aspectref1.5-aspectmaxmin3-radius3-imbalance1-rep1.csv,dim10-clusters2-instances2000-overlap1e-06-1e-05-aspectref5-aspectmaxmin1-radius1-imbalance1-rep11.csv,dim52-clusters20-instances2250-overlap1e-06-1e-05-aspectref1.5-aspectmaxmin3-radius1-imbalance1-rep4.csv,dim71-clusters6-instances2500-overlap1e-06-1e-05-aspectref3-aspectmaxmin1-radius3-imbalance2-rep2.csv,dim11-clusters13-instances3500-overlap1e-06-1e-05-aspectref5-aspectmaxmin1-radius1-imbalance1-rep11.csv,dim53-clusters19-instances4500-overlap1e-06-1e-05-aspectref3-aspectmaxmin3-radius5-imbalance1-rep2.csv,dim99-clusters10-instances3500-overlap1e-06-1e-05-aspectref3-aspectmaxmin3-radius3-imbalance2-rep1.csv

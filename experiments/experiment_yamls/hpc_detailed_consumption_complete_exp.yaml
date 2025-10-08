@@ -1,0 +1,38 @@
+experiment_info:
+  - experiment_name: hpc_complete_experiment
+
+frameworks:
+  - framework: automl4clust 
+  - framework: ml2dac
+  - framework: autocluster
+  - framework: csmartml
+
+directories:
+  - directory_results: ./experiments/results
+  - project_directory: <add-project-path>
+  - dataset_directory: ./datasets
+
+experiment_setup:
+  - number_of_cores: 1
+  - slurm_account: <add_slurm_account>
+  - hpc_or_pc: hpc
+  - partition: <add_partition_name>
+  - experiment_hours: 72
+  - sleep_time: 300
+  - soft_time_budgets: 
+    - 10
+    - 30
+    - 60
+    - 300
+    - 600
+    - 1800
+  - experiment_type: 1c_exp
+  - pm_sampling: false
+  - pm_api_service_key: _
+  - pm_device_id: _
+  - hard_time_budget: 3680
+  - seeds:
+    - 1,13,45,67,98
+  - all_datasets: true
+  - dataset_names:
+    - _

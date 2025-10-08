@@ -1,0 +1,10 @@
+dim3-clusters17-instances1344-overlap1e-06-1e-05-aspectref8-aspectmaxmin6-radius10-imbalance1.csv
+dim5-clusters20-instances264-overlap1e-06-1e-05-aspectref9-aspectmaxmin3-radius7-imbalance1.csv
+dim15-clusters16-instances1743-overlap1e-06-1e-05-aspectref6-aspectmaxmin9-radius11-imbalance2.csv
+dim28-clusters16-instances818-overlap1e-06-1e-05-aspectref1-aspectmaxmin3-radius11-imbalance3.csv
+dim49-clusters20-instances1407-overlap1e-06-1e-05-aspectref10-aspectmaxmin1-radius1-imbalance1.csv
+dim54-clusters19-instances866-overlap1e-06-1e-05-aspectref10-aspectmaxmin5-radius8-imbalance1.csv
+dim59-clusters20-instances1456-overlap1e-06-1e-05-aspectref9-aspectmaxmin4-radius1-imbalance3.csv
+dim75-clusters18-instances1264-overlap1e-06-1e-05-aspectref10-aspectmaxmin2-radius3-imbalance3.csv
+dim88-clusters20-instances1001-overlap1e-06-1e-05-aspectref1-aspectmaxmin10-radius7-imbalance1.csv
+dim92-clusters21-instances360-overlap1e-06-1e-05-aspectref6-aspectmaxmin2-radius9-imbalance1.csv

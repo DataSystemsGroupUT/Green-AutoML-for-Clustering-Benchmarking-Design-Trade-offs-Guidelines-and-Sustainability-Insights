@@ -1,0 +1,11 @@
+project_info:
+  - project_name: minipc_synthd_compound_runs
+
+multiple_exps:
+  - multiple: true
+  - yaml_dir_abs_path: ./experiments/experiment_yamls/minipc_synthd_autom_runs
+  - run_times: 5
+
+single_exp:
+  - single: false
+  - yaml_file_abs_path: _

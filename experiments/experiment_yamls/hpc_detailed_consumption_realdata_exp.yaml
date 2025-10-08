@@ -1,0 +1,32 @@
+experiment_info:
+  - experiment_name: hpc_detailed_consumption_realdata_exp
+
+frameworks:
+  - framework: automl4clust 
+  - framework: ml2dac
+
+directories:
+  - directory_results: ./experiments/results
+  - project_directory: /gpfs/helios/home/etais/hpc_3rickfs/dev/Clustering-AutoML-Energy-Efficiency-Benchmarking
+  - dataset_directory: ./realworld_datasets
+
+experiment_setup:
+  - number_of_cores: 1
+  - slurm_account: <add_slurm_account>
+  - hpc_or_pc: hpc
+  - partition: <add_partition_name>
+  - experiment_hours: 24
+  - sleep_time: 600
+  - soft_time_budgets: 
+    - 60
+    - 600
+  - experiment_type: 1c_exp
+  - pm_sampling: false
+  - pm_api_service_key: _
+  - pm_device_id: _
+  - hard_time_budget: 3680
+  - seeds:
+    - 1,13,45,67,98
+  - all_datasets: false
+  - dataset_names:
+    - arrhythmia.csv,biodeg.csv,ecoli.csv,ionosphere.csv,sonar.csv,vehicle.csv

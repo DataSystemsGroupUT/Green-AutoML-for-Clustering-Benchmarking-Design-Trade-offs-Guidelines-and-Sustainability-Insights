@@ -1,4 +1,4 @@
-# Clustering AutoML Energy Efficiency Benchmarking
+# Green AutoML for Clustering: Benchmarking Design Trade-offs, Guidelines and Sustainability Insights
 
 <!-- TABLE OF CONTENTS -->
 <details>
